@@ -1,6 +1,9 @@
 T3F Issues
 ----------
 
+[ ]Update MacOS dependency script to allow specifying which architectures to
+   target.
+
 [ ]Cloning an atlased bitmap doesn't work. I think the resource manager's
    reference is outdated once the bitmap is atlased.
 
@@ -28,16 +31,16 @@ T3F Issues
             choosing an input handling method. If SteamInput is available, we
             should 
 
-[ ]Add achievements module.
+[X]Add achievements module.
 
-   [ ]Handle achievements internally.
+   [X]Handle achievements internally.
 
-      [ ]API should allow constructing a set of achievements at program startup.
+      [X]API should allow constructing a set of achievements at program startup.
 
-      [ ]API should allow updating achievement state at arbitrary locations in
+      [X]API should allow updating achievement state at arbitrary locations in
          game code.
 
-   [ ]Use SteamUserStats if available.
+   [X]Use SteamUserStats if available.
 
 [X]Only build PhysFS with ZIP support. One or more of the other archive readers
    in PhysFS causes a crash on Android. We only need ZIP anyway.
